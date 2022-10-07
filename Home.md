@@ -1,4 +1,4 @@
-Welcome to the optimization wiki!
+* Welcome to the optimization wiki!
 -自作のEMアルゴリズム
 --「不完全な」データとは?
 --- → 何が、不足しているのか?
